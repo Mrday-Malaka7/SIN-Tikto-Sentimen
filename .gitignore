@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+.venv/
+venv/
+env_sintel/
+
+# Build/test cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local app outputs
+*.xlsx
+*.xls
+*.csv
+*.html
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
