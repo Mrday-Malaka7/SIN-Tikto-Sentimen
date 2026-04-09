@@ -25,16 +25,88 @@ File lama (`Sentinel_Main_GUI.py`, `Sentinel_V44_GUI.py`, `Tiktok-Scraping-GUI.p
 ## Prasyarat
 
 - Windows + Python 3.10+ (disarankan gunakan virtualenv yang sudah ada: `env_sintel`).
+- Python sudah terinstall dan dapat diakses dari PowerShell/CMD.
+
+## Setup Environment
+
+### Opsi 1: Menggunakan virtualenv yang sudah ada (`env_sintel`)
+
+Jika folder `env_sintel` sudah tersedia di project, Anda langsung bisa aktivasi.
+
+#### Aktivasi (Windows PowerShell):
+```powershell
+.\env_sintel\Scripts\Activate.ps1
+```
+
+#### Aktivasi (Windows CMD):
+```cmd
+env_sintel\Scripts\activate.bat
+```
+
+Setelah aktivasi berhasil, prompt terminal akan berubah menjadi `(env_sintel) C:\Project\Tools\Sentinel Sentiment Crawler>`.
+
+---
+
+### Opsi 2: Membuat virtualenv baru
+
+Jika belum ada atau ingin membuat baru:
+
+#### 1. Buat virtualenv baru
+```powershell
+python -m venv env_sintel
+```
+
+#### 2. Aktivasi virtualenv
+```powershell
+.\env_sintel\Scripts\Activate.ps1
+```
+
+#### 3. Upgrade pip (opsional tapi disarankan)
+```powershell
+python -m pip install --upgrade pip
+```
+
+---
+
+### Opsi 3: Menggunakan conda (jika sudah terinstall)
+
+```powershell
+conda create -n sentinel python=3.10
+conda activate sentinel
+```
+
+---
+
+### Deaktivasi virtualenv
+Untuk keluar dari virtualenv:
+
+```powershell
+deactivate
+```
 
 ## Instalasi Dependensi
 
-### Opsi 1 (disarankan): pakai virtualenv project
+**Pastikan virtual environment sudah diaktivasi** sebelum menjalankan perintah ini.
+
+### Opsi 1 (disarankan): menggunakan terminal dengan virtualenv aktif
+
+```powershell
+# Aktivasi dulu (jika belum)
+.\env_sintel\Scripts\Activate.ps1
+
+# Install dependensi
+pip install -r requirements.txt
+```
+
+### Opsi 2: pakai virtualenv project langsung (tanpa aktivasi)
 
 ```powershell
 env_sintel\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-### Opsi 2: Python global
+### Opsi 3: Python global
+
+Jika tidak memakai virtualenv:
 
 ```powershell
 python -m pip install -r requirements.txt
